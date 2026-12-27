@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Zachary Tancrell – Resume</title>
+  <style>
+    /* Paper: US Letter with half-inch margins. The browser's print dialog uses this. */
+    @page { size: Letter; margin: 0.5in; }
+
+    :root {
+      --text: #222;
+      --grey: #6b6b6b;
+      --rule: #b5b5b5;
+      --link: #1a5fc4;
+      --label-col: 1.54in;   /* width of the left column of section labels */
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      width: 7.5in;          /* Letter width minus the two side margins */
+      margin: 0.5in auto;
+      font: 10.5pt/1.34 "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: #fff;
+    }
+
+    a { color: var(--link); text-decoration: none; }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+
+    /* ---- Header: name on the left, contact block on the right ---- */
+    body > header {
+      display: block;            /* ATS: name, then contact, top to bottom */
+      padding-bottom: 9pt;
+    }
+    h1 { font-size: 21pt; line-height: 1.2; }
+    .tagline {
+      margin-top: 7pt;
+      font-size: 11pt;
+      font-weight: bold;
+      font-style: italic;
+    }
+    .contact {
+      display: flex;             /* pairs run across the line and wrap */
+      flex-wrap: wrap;
+      column-gap: 14pt;
+      margin-top: 6pt;
+      line-height: 1.39;
+    }
+    .contact div { white-space: nowrap; }   /* a label stays with its value */
+    .contact dt, .contact dd { display: inline; }
+    .contact dt { font-style: italic; color: var(--grey); }
+
+    /* ---- Sections: label on its own line, content below (one column, for job-site readers) ---- */
+    section {
+      border-top: 1px dashed var(--rule);
+      padding: 7pt 0 6pt;
+    }
+    section::after { content: ""; display: block; clear: both; }
+    h2 {
+      padding-top: 2pt;
+      padding-bottom: 4pt;
+      font-size: 11pt;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .content { margin-left: 0; }
+
+    /* ---- Entries: one job, project, school, certificate or honor ---- */
+    .entry {
+      padding: 6pt 0 5pt;
+      break-inside: avoid;        /* never split an entry across pages */
+      page-break-inside: avoid;   /* older browsers */
+    }
+    .entry:first-child { padding-top: 0; }
+    .entry:last-child { padding-bottom: 0; }
+    .entry + .entry { border-top: 1px dotted var(--rule); }
+
+    .entry header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12pt;
+    }
+    h3 { font-size: 11.5pt; line-height: 1.25; }
+    .dates {
+      flex: none;
+      font-size: 8.5pt;
+      color: var(--grey);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .sub { color: var(--grey); }
+    .sub small { font-size: 9.5pt; }
+
+    ul { margin-top: 3pt; padding-left: 13pt; }
+    li { break-inside: avoid; page-break-inside: avoid; }
+
+    .summary, .skills { break-inside: avoid; page-break-inside: avoid; }
+
+    /* ---- Small screens: use the screen's width, not the paper's ---- */
+    @media screen and (max-width: 8in) {
+      body { width: auto; margin: 0; padding: 16pt; }
+    }
+
+    /* ---- Print: the @page margins replace the on-screen margins ---- */
+    @media print {
+      body { width: auto; margin: 0; }
+      a { color: var(--link); }
+      h2, h3 { break-after: avoid; page-break-after: avoid; }
+      body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Zachary Tancrell</h1>
+      <p class="tagline">AI-Assisted Developer and Certified IT Technician</p>
+    </div>
+    <dl class="contact">
+      <div><dt>Location</dt> <dd>Pennsylvania, USA</dd></div>
+      <div><dt>Email</dt> <dd><span id="em"><noscript>&#122;&#116;&#97;&#110;&#99;&#114;&#101;&#108;&#108; (at) &#116;&#117;&#116;&#97;&#109;&#97;&#105;&#108; (dot) &#99;&#111;&#109;</noscript></span></dd></div>
+      <div><dt>LinkedIn</dt> <dd><a href="https://www.linkedin.com/in/zacharytancrell">linkedin.com/in/zacharytancrell</a></dd></div>
+      <div><dt>GitHub</dt> <dd><a href="https://github.com/ztancrell">github.com/ztancrell</a></dd></div>
+    </dl>
+  </header>
+
+  <main>
+
+    <!-- ===================== SUMMARY ===================== -->
+    <section>
+      <h2>Summary</h2>
+      <div class="content">
+        <p class="summary">
+          Developer who works daily with AI coding agents (Claude Code): writing the requirements
+          and briefs, judging the agents' output against them, and testing every result on real
+          hardware. Shipped cross-platform Rust tools and maintain a CI-built Linux package
+          repository, all built this way. Background in IT support and networking, with TestOut PC
+          Pro, Network Pro and Security Pro certifications. Seeking entry-level work in AI
+          evaluation, AI training data and LLM engineering. Portfolio:
+          <a href="https://github.com/ztancrell">github.com/ztancrell</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section>
+      <h2>Experience</h2>
+      <div class="content">
+
+        <article class="entry">
+          <header>
+            <h3>Self-employed</h3>
+            <span class="dates">JUL 2026 – PRESENT</span>
+          </header>
+          <p class="sub">AI-Assisted Developer (Independent Projects)</p>
+          <ul>
+            <li>Direct AI coding agents (Claude Code) to build software: set the requirements, make
+              the design decisions and test every change on real hardware.</li>
+            <li>Plan work as written briefs for parallel agents, with test-driven development and design
+              docs kept current with the code.</li>
+            <li>Built the Rust tools under Projects. 18 fixes merged upstream by the maintainers of the
+              XLibre X server and Darling (macOS apps on Linux), each reviewed before merge.</li>
+            <li>Wrote FNV ENB Cleaner by hand in PowerShell (3,000 unique downloads on Nexus Mods).</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Career and Technical School – Pennsylvania</h3>
+            <span class="dates">AUG 2025 – PRESENT</span>
+          </header>
+          <p class="sub">Night Custodian (Part-time)</p>
+          <ul>
+            <li>Work independently on the night shift, keeping classrooms, labs and shared spaces
+              clean and ready for the next day.</li>
+            <li>Follow safety and MSDS procedures; handle event setup and rapid-response
+              cleanups.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Wright Network Solutions, LLC – Phoenix, AZ</h3>
+            <span class="dates">MAY 2022 – MAY 2022</span>
+          </header>
+          <p class="sub">User Interface Designer (Contract, Remote)</p>
+          <ul>
+            <li>Improved the readability and user interface of the <strong>DNXFIREWALL</strong>
+              (<a href="https://dnxfirewall.com/">dnxfirewall.com</a>) command line interface (CLI).</li>
+            <li>Tech used: Linux · Python · Bash.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Career and Technical School – Pennsylvania</h3>
+            <span class="dates">MAY 2016 – MAY 2018</span>
+          </header>
+          <p class="sub">IT Support Technician (High school student)</p>
+          <ul>
+            <li>Provided technical support to instructors and staff as part of a team of computer
+              networking students.</li>
+            <li>Resolved support tickets in the Freshdesk ticket system and answered the tech
+              support phone line.</li>
+            <li>Troubleshot a wide range of technical problems across the school.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section>
+      <h2>Projects</h2>
+      <div class="content">
+
+        <article class="entry">
+          <header>
+            <h3>The 70-Watt Ceiling</h3>
+            <span class="dates">NOV 2026</span>
+          </header>
+          <p class="sub">Hardware troubleshooting write-up ·
+            <a href="https://ztancrell.github.io/mbp16-power-findings/">ztancrell.github.io/mbp16-power-findings</a></p>
+          <ul>
+            <li>Diagnosed why a 2019 16" MacBook Pro running Windows through Boot Camp cuts
+              CPU and GPU power a few minutes into a game, and published the measurements
+              and the fix.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>gamebooster-rs</h3>
+            <span class="dates">NOV 2026</span>
+          </header>
+          <p class="sub">Windows system-tuning CLI ·
+            <a href="https://github.com/ztancrell/gamebooster-rs">github.com/ztancrell/gamebooster-rs</a></p>
+          <ul>
+            <li>Designed and tested a Rust tool that applies documented Windows tweaks for gaming
+              (services, power plans, process priority, DNS, Game Mode) and reverses every change
+              on restore.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>zpt-artix &amp; homestead</h3>
+            <span class="dates">OCT 2026 – PRESENT</span>
+          </header>
+          <p class="sub">Linux desktop and package repository ·
+            <a href="https://github.com/ztancrell/zpt-artix">github.com/ztancrell/zpt-artix</a></p>
+          <ul>
+            <li>Maintain a pacman repository with CI builds for Artix Linux (OpenRC): 46 packages,
+              including a patched X11 desktop stack built from source and OpenRC service scripts
+              for software that ships only systemd units.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>synergy-tools</h3>
+            <span class="dates">NOV 2026</span>
+          </header>
+          <p class="sub">Cross-platform networking utility ·
+            <a href="https://github.com/ztancrell/synergy-tools">github.com/ztancrell/synergy-tools</a></p>
+          <ul>
+            <li>Designed and tested a Rust tray app that streams audio and sends files between
+              Windows, macOS and Linux PCs over the LAN, with encrypted, code-paired
+              connections.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section>
+      <h2>Skills</h2>
+      <div class="content">
+        <p class="skills">
+          AI-assisted development (Claude Code) · Multi-agent workflows · Writing specs and briefs
+          · Testing and verification · Python · Bash · Git/GitHub · CI (GitHub Actions) · Linux
+          (Arch/Artix, OpenRC) · Windows · Active Directory and Windows Server (coursework) ·
+          Microsoft Office (Word, Excel) · Networking · Troubleshooting · User Interface Design
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section>
+      <h2>Education</h2>
+      <div class="content">
+
+        <article class="entry">
+          <header>
+            <h3>High School Diploma</h3>
+            <span class="dates">MAY 2018</span>
+          </header>
+          <p class="sub">Pennsylvania</p>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Career and Technical School</h3>
+            <span class="dates">MAY 2016 – MAY 2018</span>
+          </header>
+          <p class="sub">Computer Networking, Vocational Education (attended during high school)</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section>
+      <h2>Certifications</h2>
+      <div class="content">
+
+        <article class="entry">
+          <header>
+            <h3>Introduction to Cybersecurity</h3>
+            <span class="dates">2022</span>
+          </header>
+          <p class="sub">Cisco Networking Academy</p>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>TestOut Security Pro</h3>
+            <span class="dates">2017 – 2018</span>
+          </header>
+          <p class="sub">TestOut Corporation</p>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>TestOut Network Pro</h3>
+            <span class="dates">2017 – 2018</span>
+          </header>
+          <p class="sub">TestOut Corporation</p>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>TestOut PC Pro</h3>
+            <span class="dates">2016 – 2018</span>
+          </header>
+          <p class="sub">TestOut Corporation</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== HONORS ===================== -->
+    <section>
+      <h2>Honors</h2>
+      <div class="content">
+
+        <article class="entry">
+          <header>
+            <h3>National Technical Honor Society</h3>
+            <span class="dates">MAY 2018</span>
+          </header>
+          <p class="sub">Member</p>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>NOCTI Assessment</h3>
+            <span class="dates">MAR 2018</span>
+          </header>
+          <p class="sub">National Occupational Competency Testing Institute · Score: 80%</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Builds the email link in the browser, so the address never appears as text in this file.
+    (function () {
+      var c = String.fromCharCode;
+      var a = c(122,116,97,110,99,114,101,108,108) + c(64) + c(116,117,116,97,109,97,105,108,46,99,111,109);
+      var l = document.createElement('a');
+      l.href = 'mai' + 'lto:' + a;
+      l.textContent = a;
+      document.getElementById('em').replaceChildren(l);
+    })();
+  </script>
+
+</body>
+</html>
